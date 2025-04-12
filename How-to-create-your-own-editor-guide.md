@@ -63,6 +63,11 @@ Methods that must be implemented:
     EditPartFactory createEditPartFactory();
     EditPartFactory createTreePartFactory();
 ```
+
+Please note that model file may be changed outside editor because of refactoring like renaming etc. So any class that refers to model needs to be changed when mode is changed:
+![image](https://github.com/user-attachments/assets/bd81aa16-ce39-4370-a55b-56b7d7311f87)
+
+
 ### Save and load model
 getContent and saveContent is where model get loaded and saved. Usually you need to create a factory class for this purpose and invoke factory class here.
 
@@ -75,5 +80,14 @@ buildPalette creates buttons for component in palette window.
 
 ### Build toolbar
 ## 
+
+# Create editor icons
+It is suggested to create a class to host all icons gonna to be used. Like this:
+![image](https://github.com/user-attachments/assets/4c5c68ca-c4d1-4c4f-ae24-29034f8667e5)
+
 # Sample projects
 Xross decision, state, behavior are all created using this GEF framework
+
+
+
+
